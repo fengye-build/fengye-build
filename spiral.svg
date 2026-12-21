@@ -1,126 +1,98 @@
-<svg width="850" height="720" viewBox="0 0 850 720" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    /* LSU Official Dark Theme Palette: Deep Tiger Night (#130921), Tiger Purple (#461D7C), Tiger Gold (#FDD023) */
-    .bg { fill: #130921; rx: 14px; stroke: #461D7C; stroke-width: 2; }
-    .header { font: bold 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #FDD023; }
-    .sub-header { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #C8B6E2; }
-    .node-title { font: bold 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #FDD023; }
-    .node-desc { font: 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #F3EFFF; }
-    
-    /* Deep LSU Purple spiral base track */
-    .track { fill: none; stroke: #2D1252; stroke-width: 4; stroke-linecap: round; }
-    
-    /* Bottom-to-top LSU Purple-to-Gold glowing spiral animation */
-    .spiral-glow {
-      fill: none; stroke: url(#lsu-grad); stroke-width: 4.5; stroke-linecap: round;
-      stroke-dasharray: 2200; stroke-dashoffset: 2200;
-      animation: drawUp 6s ease-out forwards;
-    }
-
-    /* Tiger Gold & Bright Violet node pulse effects */
-    .pulse-gold { fill: #FDD023; animation: pulseAnim 2s infinite ease-in-out; }
-    .pulse-violet { fill: #9D65FF; animation: pulseAnim 2s infinite ease-in-out; }
-
-    /* Sequential fade-in animations for all 8 milestones from bottom to top */
-    .g1 { opacity: 0; animation: fadeIn 0.6s ease-out 0.4s forwards; }
-    .g2 { opacity: 0; animation: fadeIn 0.6s ease-out 1.1s forwards; }
-    .g3 { opacity: 0; animation: fadeIn 0.6s ease-out 1.8s forwards; }
-    .g4 { opacity: 0; animation: fadeIn 0.6s ease-out 2.5s forwards; }
-    .g5 { opacity: 0; animation: fadeIn 0.6s ease-out 3.2s forwards; }
-    .g6 { opacity: 0; animation: fadeIn 0.6s ease-out 3.9s forwards; }
-    .g7 { opacity: 0; animation: fadeIn 0.6s ease-out 4.6s forwards; }
-    .g8 { opacity: 0; animation: fadeIn 0.8s ease-out 5.3s forwards; }
-
-    @keyframes drawUp { to { stroke-dashoffset: 0; } }
-    @keyframes fadeIn { to { opacity: 1; } }
-    @keyframes pulseAnim {
-      0%, 100% { r: 6; opacity: 1; }
-      50% { r: 9.5; opacity: 0.65; }
-    }
-  </style>
-
-  <!-- LSU Official Gradient: Deep Tiger Purple (#461D7C) -> Royal Violet (#8A4FFF) -> Tiger Gold (#FDD023) -->
+<svg width="930" height="720" viewBox="-40 0 930 720" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <!-- LSU Official Gradient: Tiger Purple -> Royal Violet -> Tiger Gold -->
     <linearGradient id="lsu-grad" x1="0%" y1="100%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#6B2FB5" />
       <stop offset="45%" stop-color="#9D65FF" />
       <stop offset="85%" stop-color="#FDD023" />
       <stop offset="100%" stop-color="#FFE680" />
     </linearGradient>
-    
-    <!-- Subtle radial glow for the top LSU summit -->
+
+    <!-- Subtle radial glow at the top summit -->
     <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#FDD023" stop-opacity="0.35" />
       <stop offset="100%" stop-color="#130921" stop-opacity="0" />
     </radialGradient>
   </defs>
 
-  <!-- Background Card with LSU Purple Border -->
-  <rect x="1" y="1" width="848" height="718" class="bg" />
-  
-  <!-- Ambient Gold Halo at the Summit -->
+  <!-- LSU Dark Purple Background Card -->
+  <rect x="-39" y="1" width="928" height="718" rx="14" fill="#130921" stroke="#461D7C" stroke-width="2" />
   <circle cx="425" cy="125" r="140" fill="url(#gold-glow)" />
 
   <!-- Header -->
-  <text x="40" y="45" class="header">🐯 Academic &amp; Research Spiral Journey</text>
-  <text x="40" y="68" class="sub-header">From ESL to Louisiana State University · Geaux Tigers! (2023 - Present)</text>
+  <text x="0" y="45" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#FDD023">🐯 Academic &amp; Research Spiral Journey</text>
+  <text x="0" y="68" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#C8B6E2">From ESL to Louisiana State University · Geaux Tigers! (2023 - Present)</text>
 
-  <!-- Bottom-to-top spiral curve path (from y=675 up to y=115) -->
-  <path class="track" d="M 425 675 C 620 675, 620 595, 425 595 C 240 595, 240 515, 425 515 C 610 515, 610 435, 425 435 C 250 435, 250 355, 425 355 C 600 355, 600 275, 425 275 C 260 275, 260 195, 425 195 C 580 195, 580 115, 425 115" />
-  <path class="spiral-glow" d="M 425 675 C 620 675, 620 595, 425 595 C 240 595, 240 515, 425 515 C 610 515, 610 435, 425 435 C 250 435, 250 355, 425 355 C 600 355, 600 275, 425 275 C 260 275, 260 195, 425 195 C 580 195, 580 115, 425 115" />
+  <!-- Base Spiral Track -->
+  <path fill="none" stroke="#2D1252" stroke-width="4" stroke-linecap="round" d="M 425 675 C 620 675, 620 595, 425 595 C 240 595, 240 515, 425 515 C 610 515, 610 435, 425 435 C 250 435, 250 355, 425 355 C 600 355, 600 275, 425 275 C 260 275, 260 195, 425 195 C 580 195, 580 115, 425 115" />
 
-  <!-- Node 1: ESL Graduation (Bottom-right start) -->
-  <g class="g1">
-    <circle cx="571" cy="635" r="6" class="pulse-violet" />
-    <text x="590" y="630" class="node-title" style="fill:#B78DFF;">2023.09 – 2024.04 · ESL Program</text>
-    <text x="590" y="650" class="node-desc">Graduated in 8 months, building strong foundations</text>
+  <!-- Animated Bottom-to-Top Glowing Spiral -->
+  <path fill="none" stroke="url(#lsu-grad)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="2200" stroke-dashoffset="2200" d="M 425 675 C 620 675, 620 595, 425 595 C 240 595, 240 515, 425 515 C 610 515, 610 435, 425 435 C 250 435, 250 355, 425 355 C 600 355, 600 275, 425 275 C 260 275, 260 195, 425 195 C 580 195, 580 115, 425 115">
+    <animate attributeName="stroke-dashoffset" from="2200" to="0" dur="5.5s" fill="freeze" />
+  </path>
+
+  <!-- Node 1: ESL Graduation -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.6s" fill="freeze" />
+    <circle cx="571" cy="635" r="6" fill="#9D65FF" />
+    <text x="590" y="630" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#B78DFF">2023.09 – 2024.04 · ESL Program</text>
+    <text x="590" y="650" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#F3EFFF">Graduated in 8 months, building strong foundations</text>
   </g>
 
-  <!-- Node 2: Community College 4.0 GPA (Bottom-left) -->
-  <g class="g2">
-    <circle cx="286" cy="555" r="6" class="pulse-violet" />
-    <text x="268" y="550" text-anchor="end" class="node-title" style="fill:#B78DFF;">2024.08 · Community College</text>
-    <text x="268" y="570" text-anchor="end" class="node-desc">Started college &amp; achieved a 4.0 GPA</text>
+  <!-- Node 2: Community College 4.0 GPA -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.1s" dur="0.6s" fill="freeze" />
+    <circle cx="286" cy="555" r="6" fill="#9D65FF" />
+    <text x="268" y="550" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#B78DFF">2024.08 · Community College</text>
+    <text x="268" y="570" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#F3EFFF">Started college &amp; achieved a 4.0 GPA</text>
   </g>
 
-  <!-- Node 3: Scholarship & Recommendation Letters (Lower-middle right) -->
-  <g class="g3">
-    <circle cx="564" cy="475" r="6" class="pulse-gold" />
-    <text x="582" y="470" class="node-title">2025.07 · Honors &amp; Recognition</text>
-    <text x="582" y="490" class="node-desc">Awarded Institutional Scholarship &amp; Prof. Recs</text>
+  <!-- Node 3: Scholarship & Recs -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.8s" dur="0.6s" fill="freeze" />
+    <circle cx="564" cy="475" r="6" fill="#FDD023" />
+    <text x="582" y="470" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FDD023">2025.07 · Honors &amp; Recognition</text>
+    <text x="582" y="490" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#F3EFFF">Awarded Institutional Scholarship &amp; Prof. Recs</text>
   </g>
 
-  <!-- Node 4: Advanced Math Tutor (Middle-left) -->
-  <g class="g4">
-    <circle cx="294" cy="395" r="6" class="pulse-gold" />
-    <text x="276" y="390" text-anchor="end" class="node-title">2025.09 · Calculus Tutor</text>
-    <text x="276" y="410" text-anchor="end" class="node-desc">Tutored 4 Advanced Mathematics courses</text>
+  <!-- Node 4: Calculus Tutor -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="2.5s" dur="0.6s" fill="freeze" />
+    <circle cx="294" cy="395" r="6" fill="#FDD023" />
+    <text x="276" y="390" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FDD023">2025.09 · Calculus Tutor</text>
+    <text x="276" y="410" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#F3EFFF">Tutored 4 Advanced Mathematics courses</text>
   </g>
 
-  <!-- Node 5: Best Employee & Perfect Evaluation (Upper-middle right) -->
-  <g class="g5">
-    <circle cx="556" cy="315" r="6" class="pulse-gold" />
-    <text x="574" y="310" class="node-title">2026.03 · Excellence Award</text>
-    <text x="574" y="330" class="node-desc">Best Employee &amp; Perfect Teaching Evaluation</text>
+  <!-- Node 5: Best Employee -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="3.2s" dur="0.6s" fill="freeze" />
+    <circle cx="556" cy="315" r="6" fill="#FDD023" />
+    <text x="574" y="310" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FDD023">2026.03 · Excellence Award</text>
+    <text x="574" y="330" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#F3EFFF">Best Employee &amp; Perfect Teaching Evaluation</text>
   </g>
 
-  <!-- Node 6: Summer NSF Research Lab (Upper-left) -->
-  <g class="g6">
-    <circle cx="301" cy="235" r="6" class="pulse-gold" />
-    <text x="283" y="230" text-anchor="end" class="node-title">2026.06 – 2026.08 · NSF Research Lab</text>
-    <text x="283" y="250" text-anchor="end" class="node-desc">Summer Undergraduate Research Experience</text>
+  <!-- Node 6: Summer NSF Lab -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="3.9s" dur="0.6s" fill="freeze" />
+    <circle cx="301" cy="235" r="6" fill="#FDD023" />
+    <text x="283" y="230" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FDD023">2026.06 – 2026.08 · NSF Research Lab</text>
+    <text x="283" y="250" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#F3EFFF">Summer Undergraduate Research Experience</text>
   </g>
 
-  <!-- Node 7: Transferred to LSU & 4.3/4.3 GPA (Top-right peak) -->
-  <g class="g7">
-    <circle cx="541" cy="155" r="7.5" class="pulse-gold" />
-    <text x="560" y="150" class="node-title" style="font-size:15px;">2026.08 – 2026.12 · Transferred to LSU</text>
-    <text x="560" y="170" class="node-desc" style="fill:#FFE680; font-weight:bold;">1st Semester @ LSU: 4.3 / 4.3 GPA! 🏆</text>
+  <!-- Node 7: Transferred to LSU & 4.3 GPA -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="4.6s" dur="0.6s" fill="freeze" />
+    <circle cx="541" cy="155" r="7.5" fill="#FDD023">
+      <animate attributeName="r" values="6.5;9.5;6.5" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="560" y="150" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FDD023">2026.08 – 2026.12 · Transferred to LSU</text>
+    <text x="560" y="170" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFE680">1st Semester @ LSU: 4.3 / 4.3 GPA! 🏆</text>
   </g>
 
-  <!-- Node 8: To Be Continued (Top center summit) -->
-  <g class="g8">
+  <!-- Node 8: To Be Continued -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="5.2s" dur="0.8s" fill="freeze" />
     <circle cx="425" cy="115" r="7" fill="#FDD023" stroke="#461D7C" stroke-width="2" />
-    <text x="425" y="92" text-anchor="middle" class="node-title" style="fill:#FFFFFF; font-size:15px;">✨ To Be Continued... (Next Chapter)</text>
+    <text x="425" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">✨ To Be Continued... (Next Chapter)</text>
   </g>
 </svg>
