@@ -1,4 +1,4 @@
-<svg width="850" height="720" viewBox="0 0 850 720" xmlns="http://w3.org/2000/svg">
+<svg width="850" height="720" viewBox="0 0 850 720" xmlns="http://www.w3.org/2000/svg">
   <style>
     /* LSU Official Dark Theme Palette: Deep Tiger Night (#130921), Tiger Purple (#461D7C), Tiger Gold (#FDD023) */
     .bg { fill: #130921; rx: 14px; stroke: #461D7C; stroke-width: 2; }
